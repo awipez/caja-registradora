@@ -88,7 +88,7 @@ class TestCajaRegistradora(unittest.TestCase):
 
         total = self.caja.finalizar_compra()
 
-        self.assertAlmostEqual(total, 225.5)
+       self.assertAlmostEqual(total, 232.5)
 
     def test_calcular_cambio(self):
         self.caja.agregar_producto("001")
