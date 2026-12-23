@@ -82,13 +82,16 @@ class TestCajaRegistradora(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.caja.agregar_producto("999")
 
+    
     def test_aplicar_descuentos(self):
         self.caja.agregar_producto("001")
         self.caja.agregar_producto("002")
 
         total = self.caja.finalizar_compra()
 
-       self.assertAlmostEqual(total, 232.5)
+        self.assertAlmostEqual(total, 232.5)
+
+
 
     def test_calcular_cambio(self):
         self.caja.agregar_producto("001")
